@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Loteria</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+ <header class="p-5">
+    
+  <nav class="container d-flex justify-content-between align-items-center">
+      <img src="img/logo.png" alt="nav-img" loading="lazy" class="nav-link" style="max-width: 300px;">
+        <ul class="nav mt-auto">
+          <li class="nav-item">
+            <a class="nav-item menu-link me-3" href="#inicio">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-item menu-link me-3" href="#galeria">Galeria</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-item menu-link" href="#contato">Contato</a>
+          </li>
+        </ul>
+        <div id="acessibilidade" class="menu-acessibilidade">
+          <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">Acessibilidade</button>
+          <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+            <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+            <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="Diminuir o tamanho da fonte">A-</button>
+            <button id="alterna-contraste" class="btn btn-primary fw-bold"><i class="bi bi-shadows"></i></button>
+          </div>
+        </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+
+  <section id="inicio" tabindex="0" class="container" style="position: relative;">
+    <div class="position-relative rounded-4 overflow-hidden shadow" style="height: 500px;">
+      <img src="img/fundo1.png" class="img-fluid w-100 h-100 position-absolute top-0 start-0" style="object-fit: cover;" alt="Fundo Loteria">
+
+      <div class="conteudo-sobreposto d-flex justify-content-between align-items-center h-100 px-5">
+        <div class="texto-inicio text-white">
+          <h1 class="display-4 text-white fst-italic fw-bold mt-3">Boas-vindas a Loteria</h1>
+          <p class="descricao text-black">Descubra como funciona o jogo de loteria.</p>
+          <a href="#loteria" class="btn btn-primary btn-lg botao-inicio fw-semibold mt-2">Quero conhecer!</a>
+      </div>
+
+       <div class="imagem-inicio">
+         <img src="img/Jogo-de-Loterias.png" class="img-jogo mb-3" alt="Jogo de Loterias">
+       </div>
+     </div>
+    </div>
+  </section>
+
+  <section id="loteria" tabindex="0">
+    <div class="container-loteria fundo-loteria">
+        <img src="img/Jogo-de-Loterias(2).png" alt="Imagem da loteria" class="loteria">
+        <h2>O que é Loteria?</h2>
+        <div class="texto-loteria">
+            <h6>A lotéria, é uma forma de jogo de apostas que envolve</h6>
+            <h6>sorteiode números aleatoriamente para um prêmio. Alguns</h6>
+            <h6>governos proibem as loterias, enquanto outros as endossam</h6>
+            <h6>ao ponto de organizar uma loteria nacional ou estadual. É</h6>
+            <h6>comum encontrar algum grau de regulamentação da loteria</h6>
+            <h6>por parte dos governos.</h6>
+
+            <h5><br><strong>Fonte:</strong> Site Toda a matéria</h5>
+        </div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <section id="galeria" tabindex="0" class="container text-center my-5 position-relative">
+    <img src="img/fundo1.png" alt="Fundo abstrativo azul da galeria" class="img-fluid position-absolute top-0 start-0 w-100 h-100" style="z-index: -1;">
+    <h2 class="mb-4 position-relative">Galeria</h2>
+    <div class="position-relative fundo-galeria">
+        <h4 class="mb-5 text-black">Imagens da lotéria:</h4>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-3">
+            <img src="img/Foto-da-Loteria-Caixa.png" alt="Imagem 1 da lotéria" class="img-fluid rounded-4 shadow">
+            </div>
+            <div class="col-md-4 mb-3">
+            <img src="img/Foto-da-Loteria-Caixa(2).png" alt="Imagem 2 da lotéria" class="img-fluid rounded-4 shadow">
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-3">
+            <img src="img/Foto-da-Loteria-Caixa(3).png" alt="Imagem 3 da lotéria" class="img-fluid rounded-4 shadow">
+            </div>
+            <div class="col-md-4 mb-3">
+            <img src="img/Foto-da-Loteria-Caixa(4).png" alt="Imagem 4 da lotéria" class="img-fluid rounded-4 shadow">
+          </div>
+       </div>
+    </div>
+  </section>
+
+  <section id="contato" tabindex="0" class="container text-center my-5 position-relative">
+    <img src="img/fundo1.png" alt="Fundo da seção de contato" class="img-fluid w-100 rounded-4 shadow">
+    <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-center align-items-center text-white">
+        <h2 class="mb-4">Entre em Contato:</h2>
+        <form class="bg-dark bg-opacity-50 p-4 rounded" style="max-width: 600px; width: 90%;">
+        <div class="mb-3 text-start">
+            <label for="nome" class="form-label">Nome:</label>
+            <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome completo">
+        </div>
+        <div class="mb-3 text-start">
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu email">
+        </div>
+        <div class="mb-3 text-start">
+            <label for="mensagem" class="form-label">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem"></textarea>
+        </div>
+        <button type="submit" class="btn btn-light fw-bold">Enviar mensagem</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ EMBAIXO DE TUDO -->
+  <footer class="text-center mt-5 mb-3">
+    <p class="fst-italic">Desenvolvido por Start by Alura. Projeto feito por Luís Paixão.</p>
+    <div class="mt-3">
+        <a href="https://facebook.com" target="_blank" class="mx-2">
+        <i class="bi bi-facebook fs-4"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="mx-2">
+        <i class="bi bi-instagram fs-4"></i>
+        </a>
+        <a href="https://tiktok.com" target="_blank" class="mx-2">
+        <i class="bi bi-tiktok fs-4"></i>
+        </a>
+        <a href="https://wa.me/seunumero" target="_blank" class="mx-2">
+        <i class="bi bi-whatsapp fs-4"></i>
+        </a>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
+  <script src="script.js"></script>

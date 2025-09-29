@@ -1,0 +1,374 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --alto-contraste-fundo: #000000;
+  --alto-constraste-texto: #ffffff;
+  --alto-constraste-link: #ffd700;
+}
+
+/* Corpo do site */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: white;
+  color: #333;
+}
+
+
+
+/* Imagens gerais */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.conteudo-sobreposto {
+  position: relative;
+  z-index: 2;
+}
+
+.texto-inicio {
+  max-width: 50%;
+}
+
+.texto-inicio h1 {
+  margin-top: -10px; /* Move o título um pouco pra cima */
+  max-width: 90%;
+  word-wrap: break-word;
+}
+
+.texto-inicio .descricao {
+  margin-top: 80px; /* Move a descrição um pouco pra cima */
+}
+
+.imagem-inicio {
+  max-width: 45%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.img-jogo {
+  width: 800px;
+  height: auto;
+  max-width: 95%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.botao-inicio {
+  margin-top: 25px;
+  background-color: #007bff;
+  border-radius: 8px;
+  padding: 12px 24px;
+  transition: background-color 0.3s ease;
+}
+
+.botao-inicio:hover {
+  background-color: #0056b3;
+}
+
+.descricao {
+  font-size: 1.25rem;
+}
+
+.fundo-loteria {
+  position: relative;
+  width: 100%;
+  min-height: 850px;
+  background-image: url('img/fundo2.png');
+  background-size: cover;
+  background-position: center;
+  padding: 40px;
+  box-sizing: border-box;
+  color: black;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.loteria {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateX(-7%) translateY(-60%);
+  max-width: 40%;
+  height: auto;
+  z-index: 2;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.fundo-loteria h2 {
+  font-size: 2rem;
+  margin-bottom: 90px;
+  text-align: center;
+  margin-top: 94px;
+}
+
+.texto-loteria {
+  width: 100%;
+  text-align: center;
+}
+
+.texto-loteria h6 {
+  transform: translateX(3%);
+  font-size: 1.1rem;
+  text-align: left;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  max-width: 700px;
+}
+
+.fundo-loteria h5 {
+  text-align: center;
+  margin-top: 55px;
+}
+
+.fundo-loteria strong {
+  color: #0054b3;
+}
+
+.nav-link {
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.menu-link {
+  color: #2a5d9f; /* azul meio escuro */
+  text-decoration: none; /* remove o risco embaixo */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.menu-link:hover {
+  color: #5a8bdc; /* azul mais claro ao passar o mouse */
+}
+
+.menu-acessibilidade {
+  position: fixed;
+  top: 2rem;
+  right: 20px;
+  z-index: 1000;
+}
+
+.rotacao-botao {
+  transform: rotate(-90deg);
+  transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+  margin-bottom: 5px;
+}
+
+.apresenta-lista {
+  display: none;
+}
+
+.alto-contraste {
+  background-color: var(--alto-contraste-fundo);
+  color: var(--alto-constraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+  background-color: var(--alto-contraste-fundo);
+  color: var(--alto-constraste-texto);
+}
+
+.alto-contraste .nav-link {
+  color: var(--alto-constraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+  background-color: var(--alto-constraste-link);
+  color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste #redepaixao {
+  background-color: none;
+}
+
+.alto-contraste #galeria {
+  background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .fundo-galeria {
+  background: none;
+}
+
+/* Seções */
+section {
+  position: relative;
+  padding: 40px 20px;
+}
+
+/* Títulos */
+h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: #0056b3;
+  margin-bottom: 30px;
+}
+
+/* Estilo uniforme para imagens principais */
+section img.img-fluid {
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px;
+}
+
+/* GALERIA COM FUNDO ABSTRATIVO */
+#galeria {
+  margin-top: 50px;
+  overflow: hidden;
+}
+
+#galeria img[alt*="Fundo abstrativo"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#galeria h2,
+#galeria p,
+#galeria .img-fluid {
+  position: relative;
+  z-index: 1;
+}
+
+/* ENTRE EM CONTATO COM IMAGEM COMPLETA */
+#contato {
+  padding: 0;
+}
+
+#contato img[alt*="Fundo da seção de contato"] {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#contato .position-absolute {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#contato h2 {
+  color: #020ff8;
+  margin-bottom: 20px;
+}
+
+#contato form {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 600px;
+}
+
+#contato label {
+  color: #0509fa;
+  font-weight: bold;
+}
+
+#contato input,
+#contato textarea {
+  color: #0509fa;
+  border-radius: 10px;
+  border: 1px solid rgb(3, 3, 247);
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+#contato button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#contato button:hover {
+  background-color: #0056b3;
+}
+
+/* Rodapé */
+footer {
+  background-color: #e6f2ff;
+  padding: 20px;
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    #contato .position-absolute {
+        padding: 20px 10px;
+    }
+
+    #contato form {
+        padding: 15px;
+    }
+
+    #contato button {
+        width: 100%;
+    }
+
+    .fundo-loteria {
+    padding: 30px 20px;
+    max-width: 95%;
+  }
+
+  .fundo-loteria h2 {
+    font-size: 1.8rem;
+  }
+
+  .fundo-loteria p {
+    font-size: 1rem;
+  }
+
+  .fundo-loteria h5 {
+    font-size: 0.9rem;
+  }
+}
