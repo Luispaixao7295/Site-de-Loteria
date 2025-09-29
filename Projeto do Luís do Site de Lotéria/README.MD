@@ -1,4 +1,4 @@
-# Site acessível pela Rede Paixão
+# Site acessível pela Loteria
 # Sobre
 Refatoração de um site implementando recursos da acessibilidade no html, css e JS.
 ## Recursos de acessibilidade
@@ -11,4 +11,5 @@ Refatoração de um site implementando recursos da acessibilidade no html, css e
 - ScrollRevealjs
 - HTML
 - CSS
+
 - JS
